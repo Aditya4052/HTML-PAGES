@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Interior</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: white;
+        }
+        .container {
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-areas:
+                "header"
+                "slider"
+                "services"
+                "portfolio"
+                "offer"
+                "testimonials"
+                "footer";
+        }
+        .grid-item {
+            padding: 80px 5%;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 40px;
+        }
+        .header {
+            grid-area: header;
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            border-bottom: 1px solid white;
+        }
+        .header h1 {
+            font-size: 26px;
+            color: black;
+        }
+        .header nav ul {
+    
+            display: flex;
+        }
+        .header nav li {
+            margin-left: 30px;
+        }
+
+        .header nav a {
+            text-decoration: none;
+            color: black;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        .slider {
+            grid-area: slider;
+            background-image: url("/img/banner2.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .slider h2 {
+            font-size: 40px;
+            padding: 15px 30px;
+        }
+        .services {
+            grid-area: services;
+            background-color: white;
+            padding: 80px 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .services img {
+            width: 100%;
+        }
+        .services h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .services p {
+            font-size: 16px;
+            color:black;
+        }
+
+        .portfolio {
+            grid-area: portfolio;
+            background-color: white;
+            padding: 80px 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .portfolio img {
+            width: 100%;
+        }
+        .portfolio h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .portfolio p {
+            font-size: 16px;
+            color:black;
+        }
+
+        .offer {
+            grid-area: offer;
+            background-color: white;
+            padding: 80px 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .offer img {
+            width: 100%;
+        }
+        .offer h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        .offer p {
+            font-size: 16px;
+            color:black;
+        }
+        .testimonials {
+            grid-area: testimonials;
+            background-color: white;
+            text-align: center;
+            color: white;
+        }
+        .testimonials h2{
+            color: black;
+        }
+
+        .testimonials .box {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .testimonials img {
+            width: 120px;
+            height: 100px;
+        }
+
+        .footer {
+            grid-area: footer;
+            background-color: rgb(50, 50, 109);
+            color: white;
+        }
+
+        .footer h3 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 26px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .footer-grid h4 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .footer-grid p {
+            font-size: 14px;
+        }
+
+        .footer  p {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <h1>Home Interior</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="slider">
+        <h2>OUR SERVICES</h2>
+    </section>
+
+    <section class="services">
+        <img src="/img/burger.jpg" alt="Service Image">
+        <div>
+            <h2>Lorem ipsum dolor sit amet</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Reiciendis aut quaerat doloremque quisquam hic quam.
+            </p>
+        </div>
+    </section>
+
+    <section class="portfolio grid-item">
+        <div>
+            <h2>Lorem ipsum dolor sit amet</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Reiciendis aut quaerat doloremque quisquam hic quam.
+                <p>lo</p>
+            </p>
+        </div>
+        <img src="/img/burger.jpg" alt="Portfolio">
+    </section>
+
+    <section class="offer grid-item">
+        <img src="/img/burger.jpg" alt="Offer">
+        <div>
+            <h2>Lorem ipsum dolor sit amet</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Reiciendis aut quaerat doloremque quisquam hic quam.
+            </p>
+        </div>
+    </section>
+
+    <section class="testimonials grid-item">
+        <h2 class="section-title">More Services</h2>
+        <div class="box">
+            <img src="/img/bk_content.jpg" alt="">
+            <img src="/img/bk_content.jpg" alt="">
+            <img src="/img/bk_content.jpg" alt="">
+        </div>
+    </section>
+
+    <footer class="footer grid-item">
+        <h3>Home Interior</h3>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Enim amet ab optio doloribus delectus maiores ea numquam vitae dolor deserunt quidem ullam laudantium quos, natus, maxime, distinctio aliquam commodi! Aperiam.</p>
+
+        <div class="footer-grid">
+            <div>
+                <h4>Contact</h4>
+                <p>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div>
+                <h4>Category</h4>
+                <p>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <div>
+                <h4>Archive</h4>
+                <p>Project 1</p>
+                <p>Project 2</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>+91 1000000000</p>
+                <p>+91 2300000000</p>
+            </div>
+        </div>
+
+        <p><u>Website Developed By Aditya Patil © 2025</u></p>
+    </footer>
+
+</div>
+
+</body>
+</html>
